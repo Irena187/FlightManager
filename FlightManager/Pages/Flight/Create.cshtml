@@ -1,0 +1,71 @@
+@page
+@model FlightManager.Pages_Flight.CreateModel
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Flight</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Flight.DepartureLocation" class="control-label"></label>
+                <input asp-for="Flight.DepartureLocation" class="form-control" />
+                <span asp-validation-for="Flight.DepartureLocation" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.ArrivalLocation" class="control-label"></label>
+                <input asp-for="Flight.ArrivalLocation" class="form-control" />
+                <span asp-validation-for="Flight.ArrivalLocation" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.DepartureTime" class="control-label"></label>
+                <input asp-for="Flight.DepartureTime" class="form-control" />
+                <span asp-validation-for="Flight.DepartureTime" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.ArrivalTime" class="control-label"></label>
+                <input asp-for="Flight.ArrivalTime" class="form-control" />
+                <span asp-validation-for="Flight.ArrivalTime" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.AircraftType" class="control-label"></label>
+                <input asp-for="Flight.AircraftType" class="form-control" />
+                <span asp-validation-for="Flight.AircraftType" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.AircraftId" class="control-label"></label>
+                <input asp-for="Flight.AircraftId" class="form-control" />
+                <span asp-validation-for="Flight.AircraftId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.PilotName" class="control-label"></label>
+                <input asp-for="Flight.PilotName" class="form-control" />
+                <span asp-validation-for="Flight.PilotName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.AvailableEconomySeats" class="control-label"></label>
+                <input asp-for="Flight.AvailableEconomySeats" class="form-control" />
+                <span asp-validation-for="Flight.AvailableEconomySeats" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight.AvailableBusinessSeats" class="control-label"></label>
+                <input asp-for="Flight.AvailableBusinessSeats" class="form-control" />
+                <span asp-validation-for="Flight.AvailableBusinessSeats" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+

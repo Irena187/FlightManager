@@ -1,0 +1,84 @@
+@page
+@model FlightManager.Pages_Passenger.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].DepartureLocation)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].ArrivalLocation)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].DepartureTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].ArrivalTime)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].AircraftType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].AircraftId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].PilotName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].AvailableEconomySeats)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Flight[0].AvailableBusinessSeats)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Flight) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.DepartureLocation)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ArrivalLocation)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DepartureTime)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ArrivalTime)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AircraftType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AircraftId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.PilotName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AvailableEconomySeats)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.AvailableBusinessSeats)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
